@@ -1,0 +1,27 @@
+# complie
+build/
+CMakeLists.txt.user
+
+# cache
+.vscode
+.cache
+
+translations/*.qm
+
+#linglong building dir
+linglong
+build
+*.log
+.vscode
+.cursor
+
+.cursorindexingignore
+.specstory
+.aider*
+.claude/
+.spec-workflow/
+.npm-cache/
+.codegraph/
+# Frontend dependencies
+web-editor/node_modules/
+build-ut/
